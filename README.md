@@ -13,8 +13,9 @@ Building clean, functional interfaces where code meets design.
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/static/v1?label=&message=LinkedIn&color=0A66C2&logo=linkedin&logoColor=white)](https://linkedin.com/in/rukmani-shahi-2835722a7)
-[![LeetCode](https://img.shields.io/static/v1?label=&message=LeetCode&color=FFA116&logo=leetcode&logoColor=black)](https://leetcode.com/u/rukmanishahi/)
 [![Gmail](https://img.shields.io/static/v1?label=&message=Gmail&color=EA4335&logo=gmail&logoColor=white)](mailto:rukmanishahi107@gmail.com)
+[![LeetCode](https://img.shields.io/static/v1?label=&message=LeetCode&color=FFA116&logo=leetcode&logoColor=black)](https://leetcode.com/u/rukmanishahi/)
+
 
 </div>
 
