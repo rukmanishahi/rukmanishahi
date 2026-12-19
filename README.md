@@ -77,7 +77,7 @@ I only started practicing consistently in October 2026, and I have kept the habi
 
 <div align="center">
 
-![Contribution Graph](https://ghchart.rshah.org/yourusername)
+![Contribution Graph](https://ghchart.rshah.org/rukmanishahi)
 
 </div>
 
