@@ -1,20 +1,34 @@
-# Hi, I'm Rukmani!
+<div align="center">
 
-Robotics Engineering student who builds clean, functional interfaces. I work where code meets design, turning ideas into products people can actually use.
+# Hi! I'm Rukmani Shahi
 
-Currently a UI/UX intern at ricoZ innovation and a freelance web developer.
+**Robotics Engineering Undergraduate • Frontend Developer • UI/UX Designer**
 
-## Tech Stack
+Building clean, functional interfaces where code meets design.
 
-**Languages:** Python, C++, C, Dart, HTML, CSS
+</div>
 
-**Frameworks and Tools:** Flutter, Android Studio
+##  Connect With Me
 
-**Databases:** MySQL
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/static/v1?label=&message=LinkedIn&color=0A66C2&logo=linkedin&logoColor=white)](https://linkedin.com/in/rukmani-shahi-2835722a7)
+[![LeetCode](https://img.shields.io/static/v1?label=&message=LeetCode&color=FFA116&logo=leetcode&logoColor=black)](https://leetcode.com/u/rukmanishahi/)
+[![Gmail](https://img.shields.io/static/v1?label=&message=Gmail&color=EA4335&logo=gmail&logoColor=white)](mailto:rukmanishahi107@gmail.com)
+
+</div>
+
+## 💻 Tech Stack
+
+<div align="center">
+
+![Tech Stack](https://skillicons.dev/icons?i=html,css,js,python,cpp,c,dart,flutter,androidstudio,mysql,git,figma)
+
+</div>
 
 **Design:** Figma, Canva
 
-## Featured Projects
+##  Featured Projects
 
 ### CO₂ Emission Calculator
 A web app that tracks daily activities and estimates your carbon footprint, with suggestions to reduce it.
@@ -31,7 +45,7 @@ A rule based chatbot that answers common student queries.
 **Stack:** Python
 [GitHub](https://github.com/yourusername/homework-helper)
 
-## Experience
+##  Experience
 
 **UI/UX Intern, ricoZ innovation**
 Designing NicheHire, a niche job board with applicant tracking.
@@ -48,14 +62,31 @@ Led a team of 30 interns through planning and execution of a large scale event.
 **Head of IT, DAV Schools Network**
 Led IT initiatives, built projects, and managed team workflows.
 
-## Currently Building
+## LeetCode
 
-* An AI blocker for a network (add one line on what it blocks and how)
+I only started practicing consistently in October 2026, and I have kept the habit going since. Problem solving is how I am sharpening my fundamentals alongside building projects.
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/rukmanishahi?theme=dark&font=Karla&ext=heatmap)](https://leetcode.com/u/rukmanishahi/)
+
+</div>
+
+##  Contribution Graph
+
+<div align="center">
+
+![Contribution Graph](https://ghchart.rshah.org/yourusername)
+
+</div>
+
+## 🔨 Currently Building
+
+* An AI blocker for a network
 * NicheHire UI/UX at ricoZ innovation
 
-## Contact
+<div align="center">
 
-📧 [rukmanishahi107@gmail.com](mailto:rukmanishahi107@gmail.com)
-💼 [LinkedIn](https://linkedin.com/in/rukmani-shahi-2835722a7)
+*I focus on consistency, curiosity, and building things that work.*
 
-I focus on consistency, curiosity, and building things that work.
+</div>
